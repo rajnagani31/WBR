@@ -1,0 +1,8 @@
+[project]
+name = "wer"
+version = "0.1.0"
+dependencies = [
+    "fastapi",
+    "pydantic>=2.12.5",
+    "uvicorn>=0.42.0",
+]
